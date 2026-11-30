@@ -32,3 +32,4 @@ Litho is a template-driven Markdown-to-LaTeX publishing ecosystem with staticall
 - [**template-notes**](https://github.com/litho-md/template-notes) — Notes and study guide template with alerts, checkboxes, keycaps, and code typography
 - [**template-uet-thesis**](https://github.com/litho-md/template-uet-thesis) — Official UET thesis, design document, and FYP report template
 
+Track the progress on our [roadmap](https://github.com/orgs/litho-md/projects/1/views/1).
