@@ -21,6 +21,9 @@ Litho is a template-driven Markdown-to-LaTeX publishing ecosystem with staticall
 - [**litho-vscode**](https://github.com/litho-md/litho-vscode) — coming soon
 - [**litho-web**](https://github.com/litho-md/litho-web) — Unified web platform for docs, browser editor, downloads, and template marketplace
 - [**litho-registry**](https://github.com/litho-md/litho-registry) — Public JSON template registry and automated submission workflows
+
+### Academic
+
 - [**uet-fyp-docs**](https://github.com/litho-md/uet-fyp-docs) — Proposal, design document, and academic deliverables
 
 ### Flagship Templates
